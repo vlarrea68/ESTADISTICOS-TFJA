@@ -1,0 +1,19 @@
+
+== versión ==
+('PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit',)
+
+== base / usuario / sesión de solo lectura ==
+('dbcsiexp', 'usrcsiexp', 'on')
+
+== tamaño de la base ==
+('8062 kB',)
+
+== esquemas de usuario ==
+('csiexp',)
+('public',)
+
+== objetos de usuario (tablas/vistas/vistas materializadas) ==
+(sin filas)
+
+== ¿existe la vista? ==
+(False,)

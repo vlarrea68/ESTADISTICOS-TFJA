@@ -1,0 +1,42 @@
+
+## Cobertura potencial (expedientes distintos de genm_expedientes con dato en cada tabla vigente)
+exp_distintos | con_vivos | con_tramites | con_sentencia | con_acuerdos | con_acumulado
+3080997 | 2996018 | 2474095 | 2542664 | 3001767 | 14490
+
+## vivos: significado de cve_MB (top 15) y si existe en admm_tramites
+cve_MB | desc_movto | n
+101 | Sentencia de Fondo | 2298809
+102 | Sobreseimiento | 276419
+103 | Desechamiento | 234845
+112 | Expediente remitido por apertura de nueva sala | 89219
+108 | Incompetencia | 77843
+111 | Otros (Concluyen) | 56158
+None | None | 53092
+107 | Expediente enviado para acumulación | 24989
+254 | Baja Manual | 22656
+109 | Atracción | 13416
+110 | Incidente de Incompetencia | 7327
+106 | Queja | 6013
+104 | Cumplimiento de Ejecutoria en Amparo | 5182
+105 | Cumplimiento de Ejecutoria en Revisión | 4206
+255 | Remisión al archivo por expediente finalizado | 2284
+
+## vivos: cve_MB sin descripción en admm_tramites
+mb_sin_catalogo | mb_nulo | total
+8 | 53092 | 3172498
+
+## vivos: contadores en base
+amp | rev | que
+324 | 186 | 300
+
+## genm_expedientes: terminacion / est_validado / est_suma (distribución)
+con_terminacion | est_validado | est_suma | count
+False | 1 | 0 | 2169639
+False | 1 | 1 | 776805
+False | 0 | 0 | 117090
+True | 0 | 1 | 24149
+True | 0 | 0 | 23771
+True | 1 | 0 | 3109
+False | 0 | 1 | 2382
+True | 1 | 1 | 667
+(['filas', 'con_mb', 'enlazan'], [(3167426, 3117028, 24103)])

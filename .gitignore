@@ -1,0 +1,18 @@
+# Entorno virtual y cachés
+.venv/
+__pycache__/
+*.pyc
+
+# Secretos: nunca versionar credenciales
+.env
+*.env
+config.local.yaml
+
+# Salidas voluminosas regenerables (los resúmenes .md/.json sí se versionan)
+outputs/**/*.parquet
+outputs/**/*.csv
+
+# Resultados crudos con nombres de partes/usuarios (datos personales, R-12): regenerar con scripts/analisis
+outputs/**/perfilado_vista.json
+outputs/**/perfilado_vista.md
+outputs/perfilado_qa/20_diagnostico_enlaces.txt
